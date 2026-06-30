@@ -40,7 +40,7 @@ A Google Contacts-like Flutter app with Firebase sync and offline support.
 
 ## Tech
 
-Flutter · Firebase Firestore · Hive (offline cache) · BLoC · auto_route · layered clean architecture ·  Material 3
+Flutter · Firebase Firestore · Hive (offline cache) · BLoC · auto_route · layered clean architecture · dependency injection · Material 3
 
 ## Screenshots
 
