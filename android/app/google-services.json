@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "956016791620",
+    "project_id": "contactdetail-66812",
+    "storage_bucket": "contactdetail-66812.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956016791620:android:dbc7a9776600b3384cec11",
+        "android_client_info": {
+          "package_name": "com.example.contact_manage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEVtdRJEddmRS_shVqQYd-WCchPRQk53c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
