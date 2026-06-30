@@ -11,18 +11,20 @@ part 'app_router.gr.dart';
 class AppRouter extends RootStackRouter {
   @override
   List<AutoRoute> get routes => [
-        AutoRoute(page: HomeRoute.page, initial: true),
+        AutoRoute(page: HomeRoute.page, initial: true,path: '/'),
         CustomRoute(
           page: ContactProfileRoute.page,
           transitionsBuilder: _slideFromRight,
           durationInMilliseconds: 280,
           reverseDurationInMilliseconds: 250,
+          path: '/contact/:id',
         ),
         CustomRoute(
           page: AddEditContactRoute.page,
           transitionsBuilder: _slideFromRight,
           durationInMilliseconds: 280,
           reverseDurationInMilliseconds: 250,
+          path: "/add-edit-contact",
         ),
       ];
 }

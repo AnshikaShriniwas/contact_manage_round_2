@@ -125,7 +125,9 @@ class _AddEditContactScreenState extends State<AddEditContactScreen> {
           icon: const Icon(Icons.close_rounded),
           onPressed: () => context.maybePop(),
         ),
-        title: Text(_isEditing ? 'Edit Contact' : 'New Contact'),
+        title: Text(_isEditing ? 'Edit Contact' : 'New Contact', 
+        style: TextStyle(color: Colors.white),
+        ),
         actions: [
           Padding(
             padding: const EdgeInsets.only(right: 12),
